@@ -766,11 +766,25 @@ Panel {
           boundsBehavior: Flickable.StopAtBounds
           flickableDirection: Flickable.VerticalFlick
           interactive: contentHeight > height
-          ScrollBar.vertical: ScrollBar { policy: ScrollBar.AsNeeded }
+          // Keep the scroll bar in its own gutter instead of over the text.
+          readonly property real scrollGutter: interactive
+            ? Math.max(panelScroll.width, Style.space(12)) + Style.space(4)
+            : Style.space(4)
+          ScrollBar.vertical: ScrollBar {
+            id: panelScroll
+            policy: ScrollBar.AsNeeded
+            contentItem: Rectangle {
+              implicitWidth: Style.space(6)
+              radius: width / 2
+              color: root.foreground
+              opacity: panelFlick.contentHeight > panelFlick.height ? 0.25 : 0.0
+            }
+            background: Item { implicitWidth: Style.space(6) }
+          }
 
           Column {
             id: contentColumn
-            width: panelFlick.width
+            width: panelFlick.width - panelFlick.scrollGutter
             spacing: Style.space(8)
 
             // ---- Reader ----

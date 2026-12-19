@@ -70,6 +70,8 @@ ownership of the biblical text.
 
 - `moduleName` and `ipcTarget` in `Panel.qml` must equal the manifest id
   (`tanakh`). The `Panel` base owns the IPC handler.
+- Reserve a scrollbar gutter on the Flickable (`scrollGutter` / `panelScroll`)
+  so the bar never covers verse text or numbers.
 - Keep `data/tanakh.sqlite` in sync with the extraction code: after editing
   `scripts/build_data.py`, rebuild with `python3 scripts/build_data.py` and
   commit the database.
