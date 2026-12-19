@@ -40,6 +40,18 @@ Search ignores niqqud, cantillation, maqaf spacing, and final-letter forms, so
 and chapter are saved between sessions. Font size is stored per widget (12–30,
 default 17) and can also be set with `omarchy bar set tanakh fontSize 20`.
 
+## Text source
+
+The Hebrew text in `data/tanakh.sqlite` is the Unicode/XML Leningrad Codex:
+
+> Unicode/XML Leningrad Codex: UXLC 2.4 (27.5), Tanach.us Inc.,
+> West Redding, CT, USA, Oct 2025. <https://tanach.us>
+
+The publisher's license allows all biblical Hebrew text, in any format, to be
+viewed or copied without restriction, and asks that Tanach.us be cited as the
+source. The MIT license in `LICENSE` covers this plugin's own code and does not
+claim ownership of the biblical text.
+
 ## Files
 
 - `Panel.qml` — bar label, keyboard panel, reader, pickers and search UI.
@@ -49,6 +61,7 @@ default 17) and can also be set with `omarchy bar set tanakh fontSize 20`.
   source files.
 - `data/tanakh.sqlite` — generated offline database (39 books, 23,213 verses).
 - `screenshot.png` — the panel shown above.
+- `NOTICE.md` — text source and attribution details.
 
 To rebuild the database from the plugin folder:
 

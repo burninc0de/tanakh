@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Build the offline Tanakh database from the UXLC XML files in ~/Dev/torah.
 
+The text is the Unicode/XML Leningrad Codex, UXLC 2.4 (27.5), Tanach.us Inc.,
+West Redding, CT, USA, Oct 2025 (https://tanach.us). Its license allows the
+biblical Hebrew text to be viewed or copied without restriction and asks that
+Tanach.us be cited as the source.
+
 Usage:
     python3 scripts/build_data.py [SOURCE_DIR]
 
