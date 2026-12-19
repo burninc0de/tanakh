@@ -1,11 +1,23 @@
 # Tanakh
 
+![Tanakh reader panel](screenshot.png)
+
 A Hebrew-only Tanakh reader for the Omarchy bar. It opens a keyboard panel
 with the current chapter, a book picker, a chapter grid, and full-text search
 across all 39 books.
 
 The text is the Unicode/XML Leningrad Codex (UXLC 2.4), with niqqud and
 cantillation marks preserved. No translations, commentary, or audio.
+
+## Install
+
+```bash
+omarchy plugin add https://github.com/burninc0de/tanakh --enable
+```
+
+This clones the plugin into Omarchy's plugin folder, validates it, enables it
+on the bar, and keeps it updatable with `omarchy plugin update tanakh`. Add
+`--yes` when running non-interactively.
 
 ## Use
 
@@ -36,6 +48,7 @@ default 17) and can also be set with `omarchy bar set tanakh fontSize 20`.
 - `scripts/build_data.py` — rebuilds `data/tanakh.sqlite` from the UXLC XML
   source files.
 - `data/tanakh.sqlite` — generated offline database (39 books, 23,213 verses).
+- `screenshot.png` — the panel shown above.
 
 To rebuild the database from the plugin folder:
 
