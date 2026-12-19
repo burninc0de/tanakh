@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "tanakh",
+  "name": "Tanakh",
+  "version": "1.0.0",
+  "author": "André Klein",
+  "license": "MIT",
+  "description": "Hebrew-only Tanakh reader with full-text search across all 39 books.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "תנ״ך",
+    "description": "Read and search the Hebrew Tanakh.",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "fontSize": 17
+    },
+    "schema": [
+      {
+        "key": "fontSize",
+        "type": "integer",
+        "label": "Font size",
+        "min": 12,
+        "max": 30,
+        "step": 1,
+        "defaultValue": 17
+      }
+    ]
+  }
+}
